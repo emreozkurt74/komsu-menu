@@ -45,12 +45,13 @@ footer a{color:#fff}
 <header><div class="wrap">
 <h1>Komşu Ev Yemekleri</h1>
 <div class="sub">2000'den beri · Kızıltoprak</div>
-<div class="date" id="dt">28 Aralık Pazartesi</div>
+<div class="date" id="dt">29 Aralık Salı</div>
 </div></header>
 <main class="wrap">
 <div class="sets" id="sets"></div>
 <!--COR-->
-<img id="mimg" src="gunun-menu.jpg?v=28c" alt="Günün menüsü: ana yemekler, çorba, soğuklar ve fiyatlar">
+<!--ICE--><div class="cor"><div class="ch">İÇECEKLER</div><ul><li><span class="n"><b>Coca-Cola</b> <span class="d">(şişe)</span></span><span class="p">70 TL</span></li><li><span class="n"><b>Coca-Cola</b> <span class="d">(kutu)</span></span><span class="p">100 TL</span></li><li><span class="n"><b>Ayran</b></span><span class="p">70 TL</span></li><li><span class="n"><b>Soda</b></span><span class="p">40 TL</span></li><li><span class="n"><b>Su</b> <span class="d">(kapalı)</span></span><span class="p">30 TL</span></li></ul></div><!--/ICE-->
+<img id="mimg" src="gunun-menu.jpg?v=29a" alt="Günün menüsü: ana yemekler, çorba, soğuklar ve fiyatlar">
 </main>
 <footer><div class="wrap">
 <b>Salonda · Gel-al · Paket · Yemeksepeti</b><br>
@@ -60,8 +61,8 @@ Sipariş: <a href="tel:02163490499">0216 349 04 99</a> · WhatsApp: <a href="htt
 <script>
 {
 const M={
- sets:[["MENÜ 1",[["Süzme Mercimek","ÇORBASI"],["","ISPANAK"],["","PİLAV"]],450],
-       ["MENÜ 2",[["Süzme Mercimek","ÇORBASI"],["Domates Soslu","KOMŞU KÖFTE / Püre ile"],["Şişe","COCA-COLA"]],550]]
+ sets:[["MENÜ 1",[["Ezogelin","ÇORBASI"],["Güveçte","NOHUT"],["Şehriyeli","BULGUR PİLAVI"]],450],
+       ["MENÜ 2",[["Ezogelin","ÇORBASI"],["Terbiyeli","SULU KÖFTE"],["","SALATA"]],550]]
 };
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('sets').innerHTML=M.sets.map(([t,it,p])=>`<div class="set"><div class="tag">${e(t)}</div><div class="items">${it.map(([d,n])=>`<b>${d?e(d)+' ':''}${e(n)}</b>`).join('<i>+</i>')}</div><span class="pr">${e(p)} TL</span></div>`).join('');
