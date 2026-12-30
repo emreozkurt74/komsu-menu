@@ -54,7 +54,7 @@ footer a{color:#fff}
 <div class="sets" id="sets"></div>
 <div class="snote" id="snote">* Menü fiyatları salon müşterileri için geçerlidir.</div>
 <!--COR-->
-<img id="mimg" src="gunun-menu.jpg?v=30a" alt="Günün menüsü: ana yemekler, çorba, soğuklar ve fiyatlar">
+<img id="mimg" src="gunun-menu.jpg?v=30b" alt="Günün menüsü: ana yemekler, çorba, soğuklar ve fiyatlar">
 </main>
 <footer><div class="wrap">
 <b>Salonda · Gel-al · Paket · Yemeksepeti · Uber Eats</b><br>
@@ -65,7 +65,7 @@ Sipariş: <a href="tel:02163490499">0216 349 04 99</a> · WhatsApp: <a href="htt
 {
 const M={
  sets:[["MENÜ 1",[["Mantar","ÇORBASI"],["Güveçte","TÜRLÜ"],["Domatesli","PİLAV"]],450,630],
-       ["MENÜ 2",[["Mantar","ÇORBASI"],["","KURU KÖFTE"],["Patates","KIZARTMASI"],["Şişe","COCA-COLA"]],550,720]]
+       ["MENÜ 2",[["Mantar","ÇORBASI"],["","KURU KÖFTE"],["Elma Dilim","PATATES"],["Şişe","COCA-COLA"]],550,720]]
 };
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('sets').innerHTML=M.sets.map(([t,it,p,o])=>`<div class="set"><div class="tag">${e(t)}</div><div class="items">${it.map(([d,n])=>`<b>${d?e(d)+' ':''}${e(n)}</b>`).join('<i>+</i>')}</div>${o?`<span class="old">${e(o)} TL</span>`:''}<span class="pr">${e(p)} TL</span></div>`).join('');
