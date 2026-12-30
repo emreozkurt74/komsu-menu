@@ -48,13 +48,13 @@ footer a{color:#fff}
 <body>
 <header><div class="wrap">
 <div class="gm">GÜNÜN MENÜLERİ</div>
-<div class="date" id="dt">29 Aralık Salı</div>
+<div class="date" id="dt">30 Aralık Çarşamba</div>
 </div></header>
 <main class="wrap">
 <div class="sets" id="sets"></div>
 <div class="snote" id="snote">* Menü fiyatları salon müşterileri için geçerlidir.</div>
 <!--COR-->
-<img id="mimg" src="gunun-menu.jpg?v=29f" alt="Günün menüsü: ana yemekler, çorba, soğuklar ve fiyatlar">
+<img id="mimg" src="gunun-menu.jpg?v=30a" alt="Günün menüsü: ana yemekler, çorba, soğuklar ve fiyatlar">
 </main>
 <footer><div class="wrap">
 <b>Salonda · Gel-al · Paket · Yemeksepeti · Uber Eats</b><br>
@@ -64,8 +64,8 @@ Sipariş: <a href="tel:02163490499">0216 349 04 99</a> · WhatsApp: <a href="htt
 <script>
 {
 const M={
- sets:[["MENÜ 1",[["Ezogelin","ÇORBASI"],["Güveçte","NOHUT"],["Şehriyeli","BULGUR PİLAVI"]],450,630],
-       ["MENÜ 2",[["Ezogelin","ÇORBASI"],["Terbiyeli","SULU KÖFTE"],["","SALATA"]],550,670]]
+ sets:[["MENÜ 1",[["Mantar","ÇORBASI"],["Güveçte","TÜRLÜ"],["Domatesli","PİLAV"]],450,630],
+       ["MENÜ 2",[["Mantar","ÇORBASI"],["","KURU KÖFTE"],["Patates","KIZARTMASI"],["Şişe","COCA-COLA"]],550,720]]
 };
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('sets').innerHTML=M.sets.map(([t,it,p,o])=>`<div class="set"><div class="tag">${e(t)}</div><div class="items">${it.map(([d,n])=>`<b>${d?e(d)+' ':''}${e(n)}</b>`).join('<i>+</i>')}</div>${o?`<span class="old">${e(o)} TL</span>`:''}<span class="pr">${e(p)} TL</span></div>`).join('');
